@@ -1,0 +1,482 @@
+[
+  {
+    "id": "FC-SKB-001",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa 7 asas SPBE menurut Perpres 95/2018?",
+    "back": "Efektivitas, keterpaduan, kesinambungan, efisiensi, akuntabilitas, interoperabilitas, keamanan.",
+    "explanation": "Akronim: E-K-K-E-A-I-K (Pasal 2 ayat 2)."
+  },
+  {
+    "id": "FC-SKB-002",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa 6 domain Arsitektur SPBE?",
+    "back": "Proses Bisnis, Data & Informasi, Infrastruktur SPBE, Aplikasi SPBE, Keamanan SPBE, dan Layanan SPBE.",
+    "explanation": "Dasar penyusunan cetak biru dan Peta Rencana SPBE 5 tahunan."
+  },
+  {
+    "id": "FC-SKB-003",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa aturan pengganti PermenPANRB 59/2020 (Evaluasi SPBE)?",
+    "back": "PermenPANRB Nomor 8 Tahun 2026 tentang Evaluasi Kinerja Pemerintah Digital (Pemdi).",
+    "explanation": "Dicabut Pasal 12 PermenPANRB 8/2026."
+  },
+  {
+    "id": "FC-SKB-004",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa beda Aplikasi Umum vs Aplikasi Khusus SPBE?",
+    "back": "Umum: standar & bagi pakai lintas instansi. Khusus: kebutuhan unik satu instansi.",
+    "explanation": "Prioritaskan Aplikasi Umum untuk mencegah silo dan duplikasi anggaran."
+  },
+  {
+    "id": "FC-SKB-005",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa fungsi SPLP dalam SPBE?",
+    "back": "Sistem Penghubung Layanan Pemerintah — jembatan pertukaran data/layanan antar instansi.",
+    "explanation": "Mencegah integrasi point-to-point yang rapuh."
+  },
+  {
+    "id": "FC-SKB-006",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Sebutkan 4 domain TOGAF (BDAT)!",
+    "back": "Business, Data, Application, Technology Architecture.",
+    "explanation": "ADM: Phase B (Business), C (Data/App), D (Tech)."
+  },
+  {
+    "id": "FC-SKB-007",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa beda Governance dan Management di COBIT 2019?",
+    "back": "Governance = EDM (Evaluate, Direct, Monitor). Management = PBRM (APO, BAI, DSS, MEA).",
+    "explanation": "Governance mengarahkan; Management merencanakan & mengeksekusi."
+  },
+  {
+    "id": "FC-SKB-008",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa instansi pembina Jabatan Fungsional Pranata Komputer?",
+    "back": "Badan Pusat Statistik (BPS).",
+    "explanation": "PermenPANRB 32/2020 Pasal 1 angka 20 (bagian angka kredit dicabut PermenPANRB 1/2023)."
+  },
+  {
+    "id": "FC-SKB-009",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Sebutkan 4 pilar utama transformasi digital pemerintahan!",
+    "back": "Tata kelola & regulasi, infrastruktur & integrasi data, layanan berorientasi pengguna, serta SDM & budaya digital.",
+    "explanation": "Keempat pilar saling menopang agar digitalisasi berkelanjutan."
+  },
+  {
+    "id": "FC-SKB-010",
+    "category": "IT Enterprise",
+    "competency": "IT Enterprise",
+    "front": "Apa rumus ROI investasi TI?",
+    "back": "ROI = ((Manfaat − Investasi) / Investasi) × 100%.",
+    "explanation": "Pastikan memakai manfaat bersih (selisih) sebagai pembilang."
+  },
+  {
+    "id": "FC-SKB-011",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa beda Utility dan Warranty di ITIL v4?",
+    "back": "Utility = fit for purpose (fungsi). Warranty = fit for use (andal, aman, tersedia, kapasitas cukup).",
+    "explanation": "Keduanya wajib hadir untuk menciptakan nilai layanan."
+  },
+  {
+    "id": "FC-SKB-012",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Sebutkan 4 dimensi Manajemen Layanan ITIL v4!",
+    "back": "Organizations & People, Information & Technology, Partners & Suppliers, Value Streams & Processes.",
+    "explanation": "Mencegah cara pandang sempit hanya pada teknologi."
+  },
+  {
+    "id": "FC-SKB-013",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa beda Incident dan Problem?",
+    "back": "Incident = gangguan yang harus segera dipulihkan. Problem = akar penyebab dari satu/lebih insiden.",
+    "explanation": "Pulihkan layanan dulu, selidiki akar masalah sesudahnya."
+  },
+  {
+    "id": "FC-SKB-014",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa 3 jenis Change Enablement di ITIL v4?",
+    "back": "Standard (pre-authorized, risiko rendah), Normal (jadwal & otorisasi), Emergency (mendesak/ECAB).",
+    "explanation": "Cepat tidak berarti tanpa dokumentasi."
+  },
+  {
+    "id": "FC-SKB-015",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa beda SLA, OLA, dan UC?",
+    "back": "SLA: TI↔Pelanggan. OLA: antar tim TI internal. UC: TI↔Vendor/pemasok eksternal.",
+    "explanation": "Target OLA dan UC harus ≥ ketatnya SLA."
+  },
+  {
+    "id": "FC-SKB-016",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Berapa batas downtime bulanan untuk SLA 99,9% (30 hari)?",
+    "back": "Sekitar 43,2 menit (0,1% × 43.200 menit).",
+    "explanation": "99%≈7,2 jam; 99,9%≈43 menit; 99,99%≈4,3 menit."
+  },
+  {
+    "id": "FC-SKB-017",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa itu Watermelon Effect pada SLA?",
+    "back": "Metrik internal tampak hijau (uptime tinggi), tetapi pengalaman pengguna merah (banyak keluhan).",
+    "explanation": "Tambahkan metrik pengalaman pengguna (XLA)."
+  },
+  {
+    "id": "FC-SKB-018",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa beda CMDB dan ITAM?",
+    "back": "CMDB: relasi teknis & dependensi antar CI. ITAM: biaya, lisensi, garansi, siklus hidup aset.",
+    "explanation": "Keduanya saling melengkapi."
+  },
+  {
+    "id": "FC-SKB-019",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa rumus Availability dari MTBF dan MTTR?",
+    "back": "Availability = MTBF / (MTBF + MTTR) × 100%.",
+    "explanation": "MTTD=deteksi; MTTR=pulih; MTBF=jeda antar gangguan."
+  },
+  {
+    "id": "FC-SKB-020",
+    "category": "Manajemen Layanan TI",
+    "competency": "Manajemen Layanan TI",
+    "front": "Apa arti Shift-Left di Service Desk?",
+    "back": "Memindahkan penyelesaian kasus umum lebih dekat ke pengguna (Tier 0 self-service / Tier 1).",
+    "explanation": "Mengurangi beban eskalasi ke tim spesialis Tier 2/3."
+  },
+  {
+    "id": "FC-SKB-021",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa dasar hukum Satu Data Indonesia pengganti Perpres 39/2019?",
+    "back": "UU Nomor 28 Tahun 2026 tentang Satu Data Indonesia.",
+    "explanation": "Mencabut Perpres 39/2019 (Pasal 139)."
+  },
+  {
+    "id": "FC-SKB-022",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Sebutkan 4 prinsip utama Satu Data Indonesia!",
+    "back": "Standar Data, Metadata, Interoperabilitas Data, dan Kode Referensi/Data Induk.",
+    "explanation": "Syarat wajib agar data bisa dibagipakaikan lintas instansi."
+  },
+  {
+    "id": "FC-SKB-023",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa beda Produsen Data vs Walidata vs Pembina Data?",
+    "back": "Produsen: menghasilkan data. Walidata: memeriksa & mengelola portal. Pembina: menetapkan standar nasional.",
+    "explanation": "Di instansi pusat, unit pengelola data dan TI menjalankan fungsi Walidata."
+  },
+  {
+    "id": "FC-SKB-024",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Berapa batas notifikasi kegagalan PDP (UU 27/2022)?",
+    "back": "Paling lambat 3 × 24 jam tertulis sejak diketahui (Pasal 46).",
+    "explanation": "Wajib disampaikan ke Subjek Data dan lembaga berwenang."
+  },
+  {
+    "id": "FC-SKB-025",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa beda Anonimisasi vs Pseudonimisasi?",
+    "back": "Anonimisasi: permanen/tidak bisa dibalik. Pseudonimisasi: masih bisa dikaitkan dengan kunci pemetaan.",
+    "explanation": "Hapus pengenal langsung untuk mengurangi risiko kebocoran."
+  },
+  {
+    "id": "FC-SKB-026",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Ringkas aturan 1NF, 2NF, 3NF!",
+    "back": "1NF: atomik. 2NF: bebas ketergantungan parsial. 3NF: bebas ketergantungan transitif.",
+    "explanation": "BCNF: setiap determinan adalah superkey."
+  },
+  {
+    "id": "FC-SKB-027",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa beda WHERE dan HAVING di SQL?",
+    "back": "WHERE menyaring baris sebelum GROUP BY; HAVING menyaring kelompok setelah agregasi.",
+    "explanation": "Logika NULL di SQL wajib memakai IS NULL / IS NOT NULL."
+  },
+  {
+    "id": "FC-SKB-028",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa arti sifat ACID pada transaksi basis data?",
+    "back": "Atomicity, Consistency, Isolation, Durability.",
+    "explanation": "Menjaga keandalan transaksi konkuren & saat gagal sistem."
+  },
+  {
+    "id": "FC-SKB-029",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa beda OLTP dan OLAP?",
+    "back": "OLTP: transaksi harian tulis cepat (3NF). OLAP: analitik historis baca agregasi (Star Schema).",
+    "explanation": "ETL ubah di staging; ELT ubah di dalam cloud warehouse."
+  },
+  {
+    "id": "FC-SKB-030",
+    "category": "Pengelolaan Data",
+    "competency": "Pengelolaan Data",
+    "front": "Apa itu Idempotency pada pipeline ETL?",
+    "back": "Menjalankan ulang pipeline untuk periode yang sama menghasilkan kondisi akhir sama tanpa duplikasi.",
+    "explanation": "Kunci penting untuk retry aman saat gangguan."
+  },
+  {
+    "id": "FC-SKB-031",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa definisi Risiko menurut ISO 31000?",
+    "back": "Efek dari ketidakpastian terhadap pencapaian sasaran organisasi.",
+    "explanation": "Bisa berupa ancaman negatif maupun peluang positif."
+  },
+  {
+    "id": "FC-SKB-032",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa beda Inherent Risk dan Residual Risk?",
+    "back": "Inherent: risiko sebelum kontrol. Residual: risiko sisa setelah kontrol diterapkan.",
+    "explanation": "Bandingkan Residual Risk terhadap Risk Appetite."
+  },
+  {
+    "id": "FC-SKB-033",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Sebutkan 4 strategi perlakuan risiko negatif!",
+    "back": "Avoid (hindari), Mitigate/Reduce (kurangi), Transfer/Share (alihkan), Accept (terima sadar).",
+    "explanation": "Akuntabilitas hukum/reputasi tidak sepenuhnya berpindah."
+  },
+  {
+    "id": "FC-SKB-034",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa rumus SLE dan ALE pada risiko kuantitatif?",
+    "back": "SLE = AV × EF; ALE = SLE × ARO.",
+    "explanation": "Manfaat bersih kontrol = (ALE_awal − ALE_sisa) − Biaya_kontrol."
+  },
+  {
+    "id": "FC-SKB-035",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa beda Asset, Vulnerability, Threat?",
+    "back": "Asset: bernilai. Vulnerability: kelemahan internal. Threat: aktor/kejadian pengganggu.",
+    "explanation": "Risiko timbul saat Threat mengeksploitasi Vulnerability pada Asset."
+  },
+  {
+    "id": "FC-SKB-036",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa aspek CIA Triad keamanan informasi?",
+    "back": "Confidentiality (kerahasiaan), Integrity (keutuhan), Availability (ketersediaan).",
+    "explanation": "Bocor=C; diubah=I; lumpuh=A."
+  },
+  {
+    "id": "FC-SKB-037",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Bagaimana menyimpan password pengguna dengan aman?",
+    "back": "Hash satu arah lambat (Argon2id/bcrypt) + salt unik per pengguna.",
+    "explanation": "Jangan plaintext, jangan enkripsi biasa, jangan MD5/SHA-1 polos."
+  },
+  {
+    "id": "FC-SKB-038",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa beda RTO dan RPO?",
+    "back": "RPO: toleransi kehilangan data (mundur ke belakang). RTO: toleransi downtime (ke depan sampai pulih).",
+    "explanation": "Uji pemulihan wajib: RTA ≤ RTO."
+  },
+  {
+    "id": "FC-SKB-039",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa 4 tahap respons insiden NIST SP 800-61?",
+    "back": "Preparation → Detection & Analysis → Containment, Eradication & Recovery → Post-Incident Activity.",
+    "explanation": "Saat containment, isolasi jaringan tanpa merusak bukti volatil."
+  },
+  {
+    "id": "FC-SKB-040",
+    "category": "Manajemen Risiko TI",
+    "competency": "Manajemen Risiko TI",
+    "front": "Apa akronim Threat Modeling STRIDE?",
+    "back": "Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege.",
+    "explanation": "Dipakai pada tahap desain sistem aman."
+  },
+  {
+    "id": "FC-SKB-041",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Apa beda Switch L2 dan Router L3?",
+    "back": "Switch meneruskan frame berdasar MAC address; Router meneruskan paket berdasar IP address.",
+    "explanation": "L4 TCP/UDP memakai nomor port."
+  },
+  {
+    "id": "FC-SKB-042",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Berapa usable host untuk CIDR /25, /26, /27?",
+    "back": "/25 = 126 host; /26 = 62 host; /27 = 30 host.",
+    "explanation": "Rumus IPv4: 2^(32−prefix) − 2."
+  },
+  {
+    "id": "FC-SKB-043",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Sebutkan 3 rentang IP Privat RFC 1918!",
+    "back": "10.0.0.0/8, 172.16.0.0/12 (s.d. 172.31.255.255), 192.168.0.0/16.",
+    "explanation": "172.32.x.x adalah IP publik!"
+  },
+  {
+    "id": "FC-SKB-044",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Sebutkan 5 port standar wajib hafal!",
+    "back": "SSH 22, DNS 53, HTTP 80, HTTPS 443, PostgreSQL 5432 (MySQL 3306, RDP 3389).",
+    "explanation": "Gunakan SSH/SFTP/HTTPS, hindari Telnet/FTP/HTTP polos."
+  },
+  {
+    "id": "FC-SKB-045",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Apa beda IDS dan IPS?",
+    "back": "IDS: pasif deteksi & alert. IPS: aktif inline memblokir serangan.",
+    "explanation": "WAF melindungi aplikasi web Layer 7 (SQLi/XSS)."
+  },
+  {
+    "id": "FC-SKB-046",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Apa beda IaaS, PaaS, dan SaaS?",
+    "back": "IaaS: sewa VM/jaringan. PaaS: runtime/managed platform. SaaS: aplikasi siap pakai.",
+    "explanation": "Tanggung jawab keamanan selalu model shared responsibility."
+  },
+  {
+    "id": "FC-SKB-047",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Apa beda VM dan Container?",
+    "back": "VM membawa guest OS penuh di atas hypervisor; Container berbagi kernel OS host sehingga jauh lebih ringan.",
+    "explanation": "Kubernetes mengorkestrasi container lintas cluster."
+  },
+  {
+    "id": "FC-SKB-048",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Hitung kapasitas usable RAID 5 & RAID 10!",
+    "back": "RAID 5 = (N−1)×C (tahan 1 disk). RAID 10 = (N/2)×C (performa & rebuild cepat).",
+    "explanation": "RAID bukan pengganti backup!"
+  },
+  {
+    "id": "FC-SKB-049",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Apa aturan Backup 3-2-1?",
+    "back": "3 salinan data, 2 media berbeda, 1 offsite (+1 immutable/air-gapped & 0 error restore).",
+    "explanation": "Uji restore berkala wajib dijalankan."
+  },
+  {
+    "id": "FC-SKB-050",
+    "category": "Infrastruktur TI",
+    "competency": "Infrastruktur TI",
+    "front": "Apa 3 pilar Observability?",
+    "back": "Metrics (angka tren), Logs (kejadian detail), Traces (jejak request lintas layanan).",
+    "explanation": "Sinkronisasi NTP wajib agar log akurat."
+  },
+  {
+    "id": "FC-SKB-051",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa 3 peran utama dalam Scrum?",
+    "back": "Product Owner (nilai/backlog), Scrum Master (proses/blocker), Developers (eksekusi Increment).",
+    "explanation": "Cocok saat kebutuhan berubah dan perlu feedback cepat."
+  },
+  {
+    "id": "FC-SKB-052",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa beda Black-Box vs White-Box Testing?",
+    "back": "Black-Box: uji fungsi I/O tanpa lihat kode (BVA, UAT). White-Box: uji logika/cabang kode internal.",
+    "explanation": "Regression test memastikan perubahan baru tak merusak fitur lama."
+  },
+  {
+    "id": "FC-SKB-053",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa beda status HTTP 401 dan 403?",
+    "back": "401 Unauthorized = belum login/kredensial salah. 403 Forbidden = sudah login tapi tidak berhak.",
+    "explanation": "429 = terlalu banyak request (rate limit)."
+  },
+  {
+    "id": "FC-SKB-054",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa 3 bagian JWT & bahaya umumnya?",
+    "back": "Header.Payload.Signature. Base64URL bukan enkripsi — jangan taruh rahasia di payload!",
+    "explanation": "OAuth 2.0 = otorisasi; OIDC = autentikasi."
+  },
+  {
+    "id": "FC-SKB-055",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa pencegahan utama SQL Injection & XSS?",
+    "back": "SQLi: Prepared Statements/Parameterized Query. XSS: output encoding, CSP, cookie HttpOnly.",
+    "explanation": "IDOR/Broken Access Control: selalu cek izin di backend."
+  },
+  {
+    "id": "FC-SKB-056",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa beda grafis Vektor dan Raster?",
+    "back": "Vektor (SVG/EPS): persamaan matematis, tajam saat diperbesar. Raster (PNG/JPEG/WebP): piksel tetap.",
+    "explanation": "Foto=Raster; logo/diagram=Vektor."
+  },
+  {
+    "id": "FC-SKB-057",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa beda Lossless vs Lossy?",
+    "back": "Lossless (PNG/FLAC/ZIP): tak ada data hilang. Lossy (JPEG/MP3/H.264): buang detail kecil agar hemat ukuran.",
+    "explanation": "Gunakan RGB untuk layar, CMYK untuk cetak."
+  },
+  {
+    "id": "FC-SKB-058",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa rumus ukuran gambar raster 24-bit uncompressed?",
+    "back": "Lebar × Tinggi × 3 byte (karena 24 bit = 3 byte per piksel).",
+    "explanation": "Teorema Nyquist: f_max audio akurat = f_sampling / 2."
+  },
+  {
+    "id": "FC-SKB-059",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa beda data SIG Vektor dan Raster?",
+    "back": "Vektor: Point, Line, Polygon (GeoJSON/EPSG:4326). Raster: grid piksel (citra satelit/DEM).",
+    "explanation": "Urutan koordinat GeoJSON: [longitude, latitude]."
+  },
+  {
+    "id": "FC-SKB-060",
+    "category": "Sistem Informasi dan Multimedia",
+    "competency": "Sistem Informasi dan Multimedia",
+    "front": "Apa 4 prinsip aksesibilitas web WCAG (POUR)?",
+    "back": "Perceivable, Operable, Understandable, Robust.",
+    "explanation": "Bar Chart wajib sumbu Y mulai dari 0 agar jujur secara visual."
+  }
+]

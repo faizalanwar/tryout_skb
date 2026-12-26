@@ -1,0 +1,95 @@
+{
+  "bankVersion": "2026.1.0",
+  "regulationVersion": "2026.1",
+  "regulationName": "Surat MenPANRB B/5457/M.SM.01.00/2024 (No. 404) & KepmenPANRB No. 674/2026",
+  "targetAgency": "Umum / Instansi Pemerintah",
+  "targetRole": "Pranata Komputer Ahli Pertama (UMUM)",
+  "targetLocation": "Bidang Tata Kelola SPBE dan Transformasi Digital",
+  "generatedAt": "2026-12-26T12:27:09.319189+00:00",
+  "totalPackages": 3,
+  "totalQuestions": 300,
+  "countsByCategory": {
+    "IT Enterprise": 66,
+    "Manajemen Layanan TI": 48,
+    "Pengelolaan Data": 54,
+    "Manajemen Risiko TI": 48,
+    "Infrastruktur TI": 42,
+    "Sistem Informasi dan Multimedia": 42
+  },
+  "countsByCompetency": {
+    "IT Enterprise": 66,
+    "Manajemen Layanan TI": 48,
+    "Pengelolaan Data": 54,
+    "Manajemen Risiko TI": 48,
+    "Infrastruktur TI": 42,
+    "Sistem Informasi dan Multimedia": 42
+  },
+  "statusCounts": {
+    "READY": 300
+  },
+  "packages": [
+    {
+      "id": "SKB-01",
+      "title": "Tryout SKB Prakom 01 — Fokus Tata Kelola & SPBE",
+      "description": "Simulasi CAT 100 soal (90 menit) mengacu kisi-kisi resmi No. 404 & fokus Tata Kelola SPBE.",
+      "order": 1,
+      "totalQuestions": 100,
+      "durationMinutes": 90,
+      "maxScore": 500,
+      "correctScore": 5,
+      "wrongScore": 0,
+      "file": "bank/packages/skb-01.json",
+      "countsByCompetency": {
+        "IT Enterprise": 22,
+        "Manajemen Layanan TI": 16,
+        "Pengelolaan Data": 18,
+        "Manajemen Risiko TI": 16,
+        "Infrastruktur TI": 14,
+        "Sistem Informasi dan Multimedia": 14
+      },
+      "difficultyProfile": "Campuran proporsional (Mudah/Sedang/HOTS)"
+    },
+    {
+      "id": "SKB-02",
+      "title": "Tryout SKB Prakom 02 — Fokus Integrasi & Data",
+      "description": "Simulasi CAT 100 soal (90 menit) berimbang lintas 6 kompetensi teknis Pranata Komputer Ahli Pertama.",
+      "order": 2,
+      "totalQuestions": 100,
+      "durationMinutes": 90,
+      "maxScore": 500,
+      "correctScore": 5,
+      "wrongScore": 0,
+      "file": "bank/packages/skb-02.json",
+      "countsByCompetency": {
+        "IT Enterprise": 22,
+        "Manajemen Layanan TI": 16,
+        "Pengelolaan Data": 18,
+        "Manajemen Risiko TI": 16,
+        "Infrastruktur TI": 14,
+        "Sistem Informasi dan Multimedia": 14
+      },
+      "difficultyProfile": "Campuran proporsional (Mudah/Sedang/HOTS)"
+    },
+    {
+      "id": "SKB-03",
+      "title": "Tryout SKB Prakom 03 — Simulasi Akhir Komprehensif",
+      "description": "Simulasi CAT 100 soal (90 menit) termasuk pembaruan regulasi UU 28/2026 & PermenPANRB 8/2026.",
+      "order": 3,
+      "totalQuestions": 100,
+      "durationMinutes": 90,
+      "maxScore": 500,
+      "correctScore": 5,
+      "wrongScore": 0,
+      "file": "bank/packages/skb-03.json",
+      "countsByCompetency": {
+        "IT Enterprise": 22,
+        "Manajemen Layanan TI": 16,
+        "Pengelolaan Data": 18,
+        "Manajemen Risiko TI": 16,
+        "Infrastruktur TI": 14,
+        "Sistem Informasi dan Multimedia": 14
+      },
+      "difficultyProfile": "Campuran proporsional (Mudah/Sedang/HOTS)"
+    }
+  ]
+}
