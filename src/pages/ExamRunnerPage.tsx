@@ -514,7 +514,7 @@ export const ExamRunnerPage: React.FC<ExamRunnerPageProps> = ({
                 <span className="h-2.5 w-2.5 rounded-full border border-md-outline-variant bg-md-surface-container-lowest" /> Kosong ({unansweredCount})
               </span>
             </div>
-            <div className="grid max-h-[60vh] grid-cols-5 gap-1.5 overflow-y-auto thin-scroll pr-1">
+            <div className="grid max-h-[60vh] grid-cols-5 gap-1.5 overflow-y-auto thin-scroll p-1.5">
               {questions.map((q, idx) => {
                 const a = answers.get(q.id);
                 const isCur = idx === currentIdx;
